@@ -1,10 +1,8 @@
 class OrderSystem{
 	
-	public static void sendOrderToKitchen(){
-		System.out.println("order sending to kitchen started");
-		
-		Kitchen.cook();
-		
-		System.out.println("order sending to kitchen ended");
+	public static void takeOrder(){
+		System.out.println("takeOrder started");
+		InventoryCheck.validate();
+		System.out.println("takeOrder ended");
 	}
 }
