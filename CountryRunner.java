@@ -1,9 +1,9 @@
-class CustomerRunner{
+class CountryRunner{
 	
-	public static void main(String info[]){
+	public static void main(String tax[]){
 		System.out.println("main started");
 		
-		Customer.address();
+		Country.run();
 		
 		System.out.println("main ended");
 	}
