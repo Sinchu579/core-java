@@ -1,9 +1,9 @@
-class HospitalRunner{
+class CustomerRunner{
 	
-	public static void main(String treatment[]){
+	public static void main(String info[]){
 		System.out.println("main started");
 		
-		Patient.sick();
+		Customer.address();
 		
 		System.out.println("main ended");
 	}
